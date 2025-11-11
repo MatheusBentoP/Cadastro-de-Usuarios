@@ -1,5 +1,5 @@
 package br.com.CadastroDeUsuarios.dto.response;
 
 
-public record UserResponse(Long id, String name, String email, Integer age) {
+public record RegisterUserResponse(String name, String email) {
 }
